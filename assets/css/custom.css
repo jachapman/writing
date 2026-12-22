@@ -1,12 +1,16 @@
-/* Literary typography for the writing portfolio */
-
-body {
-    font-family: "Palatino Linotype", "Book Antiqua",
-                 Palatino, Georgia, serif;
-}
-
-/* Comfortable reading experience for essays */
+/* Literary typography for written content */
 
 article {
+    font-family: "Palatino Linotype", "Book Antiqua",
+                 Palatino, Georgia, serif;
     line-height: 1.8;
+}
+
+/* Keep navigation clean and modern */
+
+header nav,
+header nav a {
+    font-family: system-ui, -apple-system,
+                 BlinkMacSystemFont, "Segoe UI",
+                 sans-serif;
 }
