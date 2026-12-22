@@ -1,0 +1,12 @@
+/* Literary typography for the writing portfolio */
+
+body {
+    font-family: "Palatino Linotype", "Book Antiqua",
+                 Palatino, Georgia, serif;
+}
+
+/* Comfortable reading experience for essays */
+
+article {
+    line-height: 1.8;
+}
